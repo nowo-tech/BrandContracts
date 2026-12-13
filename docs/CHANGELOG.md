@@ -5,6 +5,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-13
+
 ### Changed
 
 - PHP 8.6: `composer.json` allows PHP below 8.7 (was below 8.6). CI adds a forward-compatibility workflow with a
@@ -13,6 +15,8 @@ All notable changes to this project are documented here. The format follows
 ### Documentation
 
 - Spec Kit inventory maps the 1.1 scoped-lookup files; `docs/SECURITY.md` gains the Release security checklist (12.4.1); issue templates restored to the canonical text (REQ compliance sweep 2026-11-16).
+
+[1.1.1]: https://github.com/nowo-tech/BrandContracts/releases/tag/v1.1.1
 
 ## [1.1.0] - 2026-11-10
 
@@ -93,5 +97,5 @@ Target: **1.1.0** (new minor). Additive: `BrandProviderInterface` and every valu
   minors, `BrandAssetOrigin` may gain cases so gate on `isInlineSafe()` (IP-I6), `shades()` follows UiKit's emitter and
   may gain keys (IP-I7). SECURITY.md: text-field and URL rules updated.
 
-[Unreleased]: https://github.com/nowo-tech/BrandContracts/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/nowo-tech/BrandContracts/compare/v1.1.1...HEAD
 [1.0.0]: https://github.com/nowo-tech/BrandContracts/releases/tag/v1.0.0
