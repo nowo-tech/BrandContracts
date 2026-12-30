@@ -106,3 +106,11 @@ make rector-dry
 make igor
 git ls-files src | wc -l   # 14, equals SC-001
 ```
+
+## Related documentation
+
+- [`docs/SPEC-DRIVEN-DEVELOPMENT.md`](../../docs/SPEC-DRIVEN-DEVELOPMENT.md): how behaviour is specified and validated
+- [`docs/SPEC-KIT.md`](../../docs/SPEC-KIT.md): Spec Kit manual
+- [`docs/INSTALLATION.md`](../../docs/INSTALLATION.md): installation
+- [`docs/CONFIGURATION.md`](../../docs/CONFIGURATION.md): configuration
+- [`docs/USAGE.md`](../../docs/USAGE.md): integrator usage
