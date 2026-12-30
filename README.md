@@ -106,7 +106,7 @@ make release-check
 ## Tests and coverage
 
 - Tests: PHPUnit (PHP), unit tests only (no I/O, no framework): validation tables, fallback chains, colour math
-  checked against UiKit's emitter values for the Beacon palette
+  checked against UiKit's emitter values for the host application palette
 - PHP: 100% (gate enforced in CI by `composer test-coverage-100`, no exclusions)
 - TS/JS: N/A
 - Python: N/A

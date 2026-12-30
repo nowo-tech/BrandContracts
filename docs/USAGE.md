@@ -57,7 +57,7 @@ final class AppBrandProvider implements BrandProviderInterface
     public function getBrand(): Brand
     {
         return new Brand(
-            name: 'Beacon',
+            name: 'Example',
             light: new BrandColors('#1f6f54', '#134736', '#b42318', '#b54708', '#f3f6f4', '#0f1c18', '#ffffff'),
             dark: new BrandColors('#4aad7f', '#6bc49a', '#f97066', '#fdb022', '#0c1210', '#e6eee9', '#151c19'),
             assets: [
@@ -105,7 +105,7 @@ work with a broken database should wrap `getBrand()` in a `try` and fall back to
 ### Name, short name, eyebrow, wordmark
 
 - `name`: trimmed; never blank or invisible-only, no control characters, bidi controls or line separators (see
-  [SECURITY.md](SECURITY.md#text-fields)). `" Beacon "` is stored as `Beacon`.
+  [SECURITY.md](SECURITY.md#text-fields)). `" Example "` is stored as `Example`.
 - `shortName`: at most 12 grapheme clusters; defaults to the name cut at 12 (`International Widgets` → `Internationa`).
   The same rules and trimming apply to every text field (`shortName`, a string `eyebrow`, `wordmark`).
 - `eyebrow`: `null`, a string, or a `TranslatableInterface` (an untouched default that follows the viewer's locale).
